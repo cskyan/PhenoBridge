@@ -1,0 +1,5 @@
+include README.md README.cn.md LICENSE NOTICE.md CITATION.cff CONTRIBUTING.md requirements.txt
+recursive-include docs *.md
+recursive-include configs *.json
+recursive-include tests *.py
+include data/.gitkeep data/source/.gitkeep

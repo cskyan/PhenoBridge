@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phenobridge"
+version = "0.1.0"
+description = "Phenotype-driven gene prioritization with graph attention networks and phenotype-specific graph evidence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = ["numpy>=1.26,<3", "networkx>=3.2,<4"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/cskyan/PhenoBridge"
+
+[project.optional-dependencies]
+train = ["torch>=2.4,<3"]
+dev = ["pytest>=8,<10", "ruff>=0.9", "build>=1.2"]
+
+[project.scripts]
+phenobridge = "phenobridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]

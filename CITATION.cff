@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use PhenoBridge, cite this software version, the PhenoBridge manuscript and the data resources used in your study."
+title: "PhenoBridge"
+type: software
+version: 0.1.0
+date-released: 2026-09-29
+authors:
+  - name: "PhenoBridge contributors"
+license: Apache-2.0
+repository-code: "https://github.com/cskyan/PhenoBridge"
+abstract: "Phenotype-driven gene prioritization using graph attention networks, information-content weighting and bounded simple-path graph evidence."
